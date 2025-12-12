@@ -1,1 +1,0 @@
-# arvoredenatalyv875b
